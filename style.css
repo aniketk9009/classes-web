@@ -1,0 +1,195 @@
+/* Reset and Fonts */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  position: relative;
+  min-height: 100vh;
+  background-color: #121212;
+}
+
+/* Blurred background image */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  filter: blur(8px);
+  z-index: -1;
+  opacity: 0.3;
+}
+
+/* Logo container fixed top-left with image + text vertically aligned */
+.logo-container {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px; /* space between image and text */
+}
+
+/* Logo image */
+.logo-corner {
+  width: 80px;
+  height: auto;
+}
+
+/* Logo text below the image */
+.logo-text {
+  color: #00ff84;
+  font-weight: bold;
+  font-size: 18px;
+  font-family: 'Poppins', sans-serif;
+  user-select: none;
+}
+
+/* Header Styles */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #1c1c1c;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #00ff84;
+}
+
+/* Nav styles */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 6px 12px;
+  transition: 0.3s;
+  border-radius: 6px;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  background-color: #00ff84;
+  color: black;
+}
+
+/* Hero section */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 20px;
+  background: linear-gradient(145deg, #1e1e1e, #1e1e1e);
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  animation: slideIn 1s ease forwards;
+  opacity: 0;
+}
+
+.hero-content h1 span {
+  color: #00ff84;
+}
+
+.hero-content p {
+  margin-top: 15px;
+  font-size: 20px;
+  color: #ccc;
+  animation: fadeIn 2s ease forwards;
+  opacity: 0;
+}
+
+/* Buttons */
+.btn-container {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  background-color: #00ff84;
+  color: black;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.btn.outline {
+  background: transparent;
+  border: 2px solid #00ff84;
+  color: #00ff84;
+}
+
+.btn.outline:hover {
+  background: #00ff84;
+  color: black;
+}
+
+/* Animations */
+@keyframes slideIn {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 32px;
+  }
+  .btn-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

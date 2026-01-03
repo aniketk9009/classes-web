@@ -1,0 +1,53 @@
+.welcome-section {
+  padding: 100px 20px;
+  text-align: center;
+  background: linear-gradient(to right, #1a1a1a, #222);
+  color: white;
+}
+.welcome-section h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+.welcome-section h1 span {
+  color: #00ff84;
+}
+.welcome-section p {
+  font-size: 18px;
+  color: #ccc;
+  margin-bottom: 30px;
+}
+.features {
+  padding: 60px 20px;
+  background: #f9f9f9;
+  color: #111;
+  text-align: center;
+}
+.features h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+.feature-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.feature-box {
+  background: white;
+  padding: 25px;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.feature-box i {
+  font-size: 40px;
+  color: #00ff84;
+  margin-bottom: 10px;
+}
+.feature-box h3 {
+  margin: 10px 0;
+}
+.feature-box p {
+  font-size: 14px;
+  color: #555;
+}

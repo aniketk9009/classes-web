@@ -1,0 +1,50 @@
+.about-section {
+  padding: 80px 20px;
+  background: #1a1a1a;
+  color: white;
+  text-align: center;
+}
+.about-section h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+.about-section h1 span {
+  color: #00ff84;
+}
+.about-section p {
+  max-width: 800px;
+  margin: 0 auto 40px;
+  color: #ccc;
+  line-height: 1.6;
+}
+
+.about-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+.card {
+  background: #2a2a2a;
+  padding: 30px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: translateY(-10px);
+}
+.card i {
+  font-size: 40px;
+  color: #00ff84;
+  margin-bottom: 10px;
+}
+.card h3 {
+  margin: 10px 0;
+  color: white;
+}
+.card p {
+  font-size: 14px;
+  color: #ccc;
+}
